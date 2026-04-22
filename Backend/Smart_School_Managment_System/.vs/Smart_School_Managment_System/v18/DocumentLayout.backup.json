@@ -1,0 +1,492 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\School System\\Backend\\Smart_School_Managment_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.core\\entities\\academic\\stream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|solutionrelative:smart_school_managment_system.core\\entities\\academic\\stream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62A52D25-6649-49BC-92F5-A5247D67B17F}|Smart_School_Managment_System.Infrastucture\\Smart_School_Managment_System.Infrastucture.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.infrastucture\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62A52D25-6649-49BC-92F5-A5247D67B17F}|Smart_School_Managment_System.Infrastucture\\Smart_School_Managment_System.Infrastucture.csproj|solutionrelative:smart_school_managment_system.infrastucture\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62A52D25-6649-49BC-92F5-A5247D67B17F}|Smart_School_Managment_System.Infrastucture\\Smart_School_Managment_System.Infrastucture.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.infrastucture\\data\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62A52D25-6649-49BC-92F5-A5247D67B17F}|Smart_School_Managment_System.Infrastucture\\Smart_School_Managment_System.Infrastucture.csproj|solutionrelative:smart_school_managment_system.infrastucture\\data\\schooldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.core\\entities\\academic\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|solutionrelative:smart_school_managment_system.core\\entities\\academic\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.core\\entities\\academic\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|solutionrelative:smart_school_managment_system.core\\entities\\academic\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.core\\entities\\academic\\academicyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|solutionrelative:smart_school_managment_system.core\\entities\\academic\\academicyear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.core\\entities\\timetable\\timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|solutionrelative:smart_school_managment_system.core\\entities\\timetable\\timetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.core\\entities\\timetable\\timetableperiod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|solutionrelative:smart_school_managment_system.core\\entities\\timetable\\timetableperiod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.core\\entities\\academic\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8A804C-F69D-4D5D-ACD2-43F78A093CBA}|Smart_School_Managment_System.Core\\Smart_School_Managment_System.Core.csproj|solutionrelative:smart_school_managment_system.core\\entities\\academic\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\commands\\academic\\timetablecommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\commands\\academic\\timetablecommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\commands\\academic\\subjectcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\commands\\academic\\subjectcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\commands\\academic\\gradeclasscommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\commands\\academic\\gradeclasscommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\commands\\academic\\deletegradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\commands\\academic\\deletegradecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\commands\\academic\\deleteacademicyearcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\commands\\academic\\deleteacademicyearcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\commands\\academic\\classcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\commands\\academic\\classcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\commands\\academic\\academicyearcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\commands\\academic\\academicyearcommands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62A52D25-6649-49BC-92F5-A5247D67B17F}|Smart_School_Managment_System.Infrastucture\\Smart_School_Managment_System.Infrastucture.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.infrastucture\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62A52D25-6649-49BC-92F5-A5247D67B17F}|Smart_School_Managment_System.Infrastucture\\Smart_School_Managment_System.Infrastucture.csproj|solutionrelative:smart_school_managment_system.infrastucture\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system.application\\handlers\\students\\createstudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA43553-4D73-4AED-ACF8-7647F89BA924}|Smart_School_Managment_System.Application\\Smart_School_Managment_System.Application.csproj|solutionrelative:smart_school_managment_system.application\\handlers\\students\\createstudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\controllers\\busescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\controllers\\busescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|d:\\school system\\backend\\smart_school_managment_system\\smart_school_managment_system\\smart_school_managment_system.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61053746-5F2C-4BD3-BE61-01E64C23C3C6}|Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj|solutionrelative:smart_school_managment_system\\smart_school_managment_system.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Grade.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Core\\Entities\\Academic\\Grade.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Grade.cs*",
+              "RelativeToolTip": "Smart_School_Managment_System.Core\\Entities\\Academic\\Grade.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAlwCMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:41:30.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Stream.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Stream.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Core\\Entities\\Academic\\Stream.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Stream.cs*",
+              "RelativeToolTip": "Smart_School_Managment_System.Core\\Entities\\Academic\\Stream.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:40:31.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AcademicYear.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\AcademicYear.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Core\\Entities\\Academic\\AcademicYear.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\AcademicYear.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Core\\Entities\\Academic\\AcademicYear.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:39:29.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Section.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Section.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Core\\Entities\\Academic\\Section.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Section.cs*",
+              "RelativeToolTip": "Smart_School_Managment_System.Core\\Entities\\Academic\\Section.cs*",
+              "ViewState": "AgIAADgAAAAAAAAAAAAlwEMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:59:52.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Infrastucture\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Infrastucture\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Infrastucture\\Data\\DbSeeder.cs*",
+              "RelativeToolTip": "Smart_School_Managment_System.Infrastucture\\Data\\DbSeeder.cs*",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAUwFQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T21:03:11.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SchoolDbContext.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Infrastucture\\Data\\SchoolDbContext.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Infrastucture\\Data\\SchoolDbContext.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Infrastucture\\Data\\SchoolDbContext.cs*",
+              "RelativeToolTip": "Smart_School_Managment_System.Infrastucture\\Data\\SchoolDbContext.cs*",
+              "ViewState": "AgIAAJoBAAAAAAAAAAAuwDAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:57:16.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Subject.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Core\\Entities\\Academic\\Subject.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Academic\\Subject.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Core\\Entities\\Academic\\Subject.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:50:32.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Timetable.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Timetable\\Timetable.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Core\\Entities\\Timetable\\Timetable.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Timetable\\Timetable.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Core\\Entities\\Timetable\\Timetable.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:55:20.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TimetablePeriod.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Timetable\\TimetablePeriod.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Core\\Entities\\Timetable\\TimetablePeriod.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Core\\Entities\\Timetable\\TimetablePeriod.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Core\\Entities\\Timetable\\TimetablePeriod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:55:21.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TimetableCommands.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\TimetableCommands.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Commands\\Academic\\TimetableCommands.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\TimetableCommands.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Commands\\Academic\\TimetableCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:54.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubjectCommands.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\SubjectCommands.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Commands\\Academic\\SubjectCommands.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\SubjectCommands.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Commands\\Academic\\SubjectCommands.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:52.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GradeClassCommands.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\GradeClassCommands.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Commands\\Academic\\GradeClassCommands.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\GradeClassCommands.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Commands\\Academic\\GradeClassCommands.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:48.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DeleteGradeCommand.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteGradeCommand.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteGradeCommand.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteGradeCommand.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteGradeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:46.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeleteAcademicYearCommand.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteAcademicYearCommand.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteAcademicYearCommand.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteAcademicYearCommand.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Commands\\Academic\\DeleteAcademicYearCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:44.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClassCommands.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\ClassCommands.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Commands\\Academic\\ClassCommands.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\ClassCommands.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Commands\\Academic\\ClassCommands.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:39.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AcademicYearCommands.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\AcademicYearCommands.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Commands\\Academic\\AcademicYearCommands.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Commands\\Academic\\AcademicYearCommands.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Commands\\Academic\\AcademicYearCommands.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAiwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:36:34.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Services\\JwtTokenService.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "Smart_School_Managment_System\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAowIYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:06:02.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Services\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Services\\CurrentUserService.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Services\\CurrentUserService.cs",
+              "RelativeToolTip": "Smart_School_Managment_System\\Services\\CurrentUserService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:05:57.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "Smart_School_Managment_System\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T12:58:57.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Program.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Program.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Program.cs",
+              "RelativeToolTip": "Smart_School_Managment_System\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAowFcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:51:40.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Infrastucture\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Infrastucture\\Services\\TokenService.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Infrastucture\\Services\\TokenService.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Infrastucture\\Services\\TokenService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:14:39.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Interfaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Interfaces\\ITokenService.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Interfaces\\ITokenService.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Interfaces\\ITokenService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T13:14:04.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Smart_School_Managment_System\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:00:19.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Smart_School_Managment_System\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T20:54:02.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateStudentCommandHandler.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Handlers\\Students\\CreateStudentCommandHandler.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System.Application\\Handlers\\Students\\CreateStudentCommandHandler.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System.Application\\Handlers\\Students\\CreateStudentCommandHandler.cs",
+              "RelativeToolTip": "Smart_School_Managment_System.Application\\Handlers\\Students\\CreateStudentCommandHandler.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwEQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:50:19.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Smart_School_Managment_System.API.csproj",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj",
+              "RelativeToolTip": "Smart_School_Managment_System\\Smart_School_Managment_System.API.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T20:48:51.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BusesController.cs",
+              "DocumentMoniker": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Controllers\\BusesController.cs",
+              "RelativeDocumentMoniker": "Smart_School_Managment_System\\Controllers\\BusesController.cs",
+              "ToolTip": "D:\\School System\\Backend\\Smart_School_Managment_System\\Smart_School_Managment_System\\Controllers\\BusesController.cs",
+              "RelativeToolTip": "Smart_School_Managment_System\\Controllers\\BusesController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:48:19.773Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

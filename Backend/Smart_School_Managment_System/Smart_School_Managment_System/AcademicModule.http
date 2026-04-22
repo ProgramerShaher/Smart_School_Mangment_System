@@ -1,0 +1,255 @@
+### ═══════════════════════════════════════════════════════
+### Academic Management Module - API Testing
+### Smart School Management System
+### ═══════════════════════════════════════════════════════
+
+@baseUrl = https://localhost:7001
+@token = YOUR_JWT_TOKEN_HERE
+
+### ═══════════════════════════════════════════════════════
+### 1. AUTHENTICATION (Get Token First)
+### ═══════════════════════════════════════════════════════
+
+### Login to get JWT token
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@school.com",
+  "password": "Admin@123"
+}
+
+### ═══════════════════════════════════════════════════════
+### 2. ACADEMIC YEARS
+### ═══════════════════════════════════════════════════════
+
+### Get All Academic Years
+GET {{baseUrl}}/api/academic-years?pageNumber=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Get Active Academic Years Only
+GET {{baseUrl}}/api/academic-years?isActive=true
+Authorization: Bearer {{token}}
+
+### Get Current Academic Year
+GET {{baseUrl}}/api/academic-years?isCurrent=true
+Authorization: Bearer {{token}}
+
+### Create Academic Year (Requires: Admin or AcademicManager)
+POST {{baseUrl}}/api/academic-years
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "yearName": "2025-2026",
+  "startDate": "2025-09-01",
+  "endDate": "2026-06-30",
+  "isCurrent": true
+}
+
+### Update Academic Year Status (Requires: Admin or AcademicManager)
+PUT {{baseUrl}}/api/academic-years/1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "id": 1,
+  "isCurrent": true,
+  "isActive": true
+}
+
+### ═══════════════════════════════════════════════════════
+### 3. SUBJECTS
+### ═══════════════════════════════════════════════════════
+
+### Get All Subjects
+GET {{baseUrl}}/api/subjects?pageNumber=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Get Subject by ID
+GET {{baseUrl}}/api/subjects/1
+Authorization: Bearer {{token}}
+
+### Get Optional Subjects Only
+GET {{baseUrl}}/api/subjects?isOptional=true
+Authorization: Bearer {{token}}
+
+### Create Subject (Requires: Admin, AcademicManager, or Teacher)
+POST {{baseUrl}}/api/subjects
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "subjectName": "الرياضيات",
+  "subjectCode": "MATH101",
+  "credits": 3,
+  "description": "مادة الرياضيات للصف الأول الثانوي",
+  "isOptional": false
+}
+
+### Update Subject (Requires: Admin, AcademicManager, or Teacher)
+PUT {{baseUrl}}/api/subjects/1
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "id": 1,
+  "subjectName": "الرياضيات المتقدمة",
+  "credits": 4,
+  "description": "مادة الرياضيات المتقدمة",
+  "isOptional": false
+}
+
+### Delete Subject - Soft Delete (Requires: Admin or AcademicManager)
+DELETE {{baseUrl}}/api/subjects/1
+Authorization: Bearer {{token}}
+
+### ═══════════════════════════════════════════════════════
+### 4. GRADES (LEVELS)
+### ═══════════════════════════════════════════════════════
+
+### Get All Grades
+GET {{baseUrl}}/api/grades
+Authorization: Bearer {{token}}
+
+### Get Active Grades Only
+GET {{baseUrl}}/api/grades?isActive=true
+Authorization: Bearer {{token}}
+
+### Create Grade (Requires: Admin or AcademicManager)
+POST {{baseUrl}}/api/grades
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "gradeName": "الصف الأول الثانوي",
+  "gradeLevel": 10,
+  "description": "المرحلة الثانوية - الصف الأول"
+}
+
+### ═══════════════════════════════════════════════════════
+### 5. CLASSES
+### ═══════════════════════════════════════════════════════
+
+### Get All Classes
+GET {{baseUrl}}/api/classes?pageNumber=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Get Classes by Grade
+GET {{baseUrl}}/api/classes/by-grade/1
+Authorization: Bearer {{token}}
+
+### Create Class (Requires: Admin or AcademicManager)
+POST {{baseUrl}}/api/classes
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "className": "1-أ",
+  "gradeId": 1,
+  "capacity": 30
+}
+
+### ═══════════════════════════════════════════════════════
+### 6. TIMETABLE
+### ═══════════════════════════════════════════════════════
+
+### Get Timetable by Class
+GET {{baseUrl}}/api/timetable/class/1?academicYearId=1&semester=الفصل الأول
+Authorization: Bearer {{token}}
+
+### Get Timetable by Teacher
+GET {{baseUrl}}/api/timetable/teacher/1?dayOfWeek=الأحد
+Authorization: Bearer {{token}}
+
+### Create Timetable (Requires: Admin, AcademicManager, or Teacher)
+POST {{baseUrl}}/api/timetable
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "sectionId": 1,
+  "academicYearId": 1,
+  "semester": "الفصل الأول",
+  "effectiveFrom": "2025-09-01",
+  "effectiveTo": "2026-01-31"
+}
+
+### Create Timetable Period (Requires: Admin, AcademicManager, or Teacher)
+POST {{baseUrl}}/api/timetable/period
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "timetableId": 1,
+  "dayOfWeek": "الأحد",
+  "periodNumber": 1,
+  "subjectId": 1,
+  "teacherId": 1,
+  "startTime": "08:00:00",
+  "endTime": "08:45:00",
+  "duration": 45,
+  "periodType": "محاضرة",
+  "roomNumber": "101"
+}
+
+### ═══════════════════════════════════════════════════════
+### 7. VALIDATION TESTS
+### ═══════════════════════════════════════════════════════
+
+### Test: Invalid Year Name Format (Should Fail)
+POST {{baseUrl}}/api/academic-years
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "yearName": "2025",
+  "startDate": "2025-09-01",
+  "endDate": "2026-06-30"
+}
+
+### Test: Invalid Subject Code (Should Fail)
+POST {{baseUrl}}/api/subjects
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "subjectName": "الرياضيات",
+  "subjectCode": "math-101",
+  "credits": 3
+}
+
+### Test: Teacher Conflict (Should Fail if teacher has another class at same time)
+POST {{baseUrl}}/api/timetable/period
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "timetableId": 1,
+  "dayOfWeek": "الأحد",
+  "periodNumber": 1,
+  "subjectId": 2,
+  "teacherId": 1,
+  "startTime": "08:00:00",
+  "endTime": "08:45:00",
+  "duration": 45
+}
+
+### ═══════════════════════════════════════════════════════
+### 8. AUTHORIZATION TESTS
+### ═══════════════════════════════════════════════════════
+
+### Test: Create Subject without Token (Should Fail - 401 Unauthorized)
+POST {{baseUrl}}/api/subjects
+Content-Type: application/json
+
+{
+  "subjectName": "Test Subject",
+  "subjectCode": "TEST101",
+  "credits": 3
+}
+
+### Test: Delete Subject with Student Role (Should Fail - 403 Forbidden)
+### (Requires token with Student role)
+DELETE {{baseUrl}}/api/subjects/1
+Authorization: Bearer {{token}}

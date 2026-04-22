@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Smart_School_Managment_System.Core/1.0.0": {
+        "runtime": {
+          "Smart_School_Managment_System.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Smart_School_Managment_System.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
